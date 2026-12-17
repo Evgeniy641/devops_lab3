@@ -1,4 +1,5 @@
-какой-то текст
-<<<<<<< HEAD
+#lab3
+
+## Tests
 Hello, Local and Remote Worlds!
 
